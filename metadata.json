@@ -1,0 +1,6 @@
+{
+  "name": "Raidas",
+  "description": "Bike-Taxi, Auto, Car Never too Far! Get in 5 mins at unbeatable prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
